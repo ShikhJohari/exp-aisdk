@@ -1,6 +1,8 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# dependencies
+# =======================
+# DEPENDENCIES
+# =======================
 /node_modules
 /.pnp
 .pnp.*
@@ -10,32 +12,268 @@
 !.yarn/releases
 !.yarn/versions
 
-# testing
-/coverage
+# pnpm
+.pnpm-debug.log*
+.pnpm-store/
 
-# next.js
+# =======================
+# NEXT.JS & BUILD
+# =======================
 /.next/
 /out/
-
-# production
 /build
+/dist
+/.turbo
+/build-storybook
+storybook-static/
 
-# misc
-.DS_Store
-*.pem
+# =======================
+# TESTING & COVERAGE
+# =======================
+/coverage
+/.nyc_output
+.coverage/
+junit.xml
+coverage.xml
+*.lcov
 
-# debug
+# =======================
+# ENVIRONMENT & SECRETS
+# =======================
+# Environment files (all variations)
+.env
+.env.*
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# API Keys & Secrets
+secrets/
+.secrets
+api-keys.json
+service-account*.json
+firebase-adminsdk*.json
+google-services.json
+GoogleService-Info.plist
+
+# =======================
+# AI SDK SPECIFIC
+# =======================
+# Large model files
+*.model
+*.bin
+*.gguf
+*.safetensors
+models/
+trained-models/
+checkpoints/
+
+# Training data & datasets  
+datasets/
+training-data/
+data/raw/
+data/processed/
+*.csv
+*.jsonl
+*.parquet
+
+# AI API response caches
+.ai-cache/
+api-cache/
+embedding-cache/
+
+# Vector databases
+*.sqlite
+*.db
+chroma/
+pinecone/
+weaviate/
+
+# =======================
+# LOGS & DEBUG
+# =======================
+logs/
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-.pnpm-debug.log*
+lerna-debug.log*
+.npm-debug.log
 
-# env files (can opt-in for committing if needed)
-.env*
+# Runtime logs
+pids
+*.pid
+*.seed
+*.pid.lock
 
-# vercel
+# =======================
+# CACHE & TEMPORARY
+# =======================
+# Various caches
+.cache/
+.eslintcache
+.stylelintcache
+.parcel-cache/
+.swc/
+
+# Temporary directories
+tmp/
+temp/
+.tmp/
+.temp/
+
+# =======================
+# IDE & EDITORS
+# =======================
+# VSCode
+.vscode/
+*.code-workspace
+
+# IntelliJ/WebStorm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-*
+
+# Vim
+[._]*.s[a-v][a-z]
+[._]*.sw[a-p]
+[._]s[a-rt-v][a-z]
+[._]ss[a-gi-z]
+[._]sw[a-p]
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+
+# =======================
+# OS GENERATED FILES
+# =======================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# =======================
+# CERTIFICATES & KEYS
+# =======================
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.keystore
+private-key*
+public-key*
+
+# =======================
+# DEPLOYMENT & SERVICES
+# =======================
 .vercel
+.netlify/
+.firebase/
+.amplify/
+.serverless/
 
-# typescript
+# Docker
+.dockerignore
+Dockerfile.prod
+docker-compose.override.yml
+docker-compose.*.yml
+
+# Kubernetes
+*.kubeconfig
+kube-config*
+
+# =======================
+# BACKUP & ARCHIVES
+# =======================
+*.bak
+*.backup
+*.swp
+*.swo
+*.orig
+*.rej
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# =======================
+# TYPESCRIPT & BUILD
+# =======================
 *.tsbuildinfo
 next-env.d.ts
+
+# =======================
+# PACKAGE MANAGERS
+# =======================
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# =======================
+# MISC GENERATED
+# =======================
+sitemap.xml
+robots.txt
+.well-known/
+
+# Performance monitoring
+.lighthouseci/
+lighthouse-report.html
+
+# Storybook
+.storybook/public
+chromatic.yml
+
+# GraphQL
+schema.json
+schema.graphql
+generated/
+
+# =======================
+# PROJECT SPECIFIC
+# =======================
+# Add any project-specific patterns below
